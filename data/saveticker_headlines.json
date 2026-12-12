@@ -1,11 +1,53 @@
 {
-  "updated_at": "2026-12-12T07:47:00Z",
+  "updated_at": "2026-12-12T16:46:00Z",
   "source": "https://saveticker.com/news",
   "items": [
     {
+      "source": "로이터",
+      "title": "리야드가 이스라엘을 인정할 때까지 사우디 원자력 발전 최종 합의는 없을 것이라고 미국 밝혀",
+      "published": "2026-12-13 (4분 전)",
+      "excerpt": "미국이 사우디아라비아의 이스라엘 인정 전까지는 사우디 원자력 발전 최종 합의가 없을 것이라고 밝힘.",
+      "link": "https://saveticker.com/news"
+    },
+    {
+      "source": "파이낸셜주스 · 속보",
+      "title": "미국 고위 당국자: 트럼프 대통령-시진핑 회동, 무역 합의 진전 평가",
+      "published": "2026-12-13 (59분 전)",
+      "excerpt": "미 고위 당국자가 트럼프 대통령과 시진핑 주석 회동에서 무역 합의 진전을 평가하면서도 중국과의 중대한 협상은 예상하지 않는다고 밝힘.",
+      "link": "https://saveticker.com/news"
+    },
+    {
+      "source": "로이터 · 속보",
+      "title": "인도, 2027년 7월 31일까지 원당 무관세 수입 허용",
+      "published": "2026-12-13 (44분 전)",
+      "excerpt": "인도 정부가 2027년 7월 31일까지 수량 제한 없이 원당 무관세 수입을 허용하되 수입업체 등록증 취득을 의무화함.",
+      "link": "https://saveticker.com/news"
+    },
+    {
+      "source": "로이터",
+      "title": "[2보] 인도, 왓츠앱 같은 메시징 앱에 대한 SIM 연동 규정 강화로 새로운 차질",
+      "published": "2026-12-13 (1시간 전)",
+      "excerpt": "인도가 1월 1일부터 휴대전화 SIM 카드와 연동된 경우에만 메시징 앱의 새 계정을 추가할 수 있도록 규정을 강화함.",
+      "link": "https://saveticker.com/news"
+    },
+    {
+      "source": "로이터",
+      "title": "빔 테라퓨틱스의 겸상적혈구 치료제, 초기 단계 연구에서 증상 완화",
+      "published": "2026-12-13 (1시간 전)",
+      "excerpt": "빔 테라퓨틱스의 겸상적혈구 치료제가 초기 임상 연구에서 증상 완화 효과를 보였다는 로이터 보도.",
+      "link": "https://saveticker.com/news"
+    },
+    {
+      "source": "로이터",
+      "title": "버진 애틀랜틱, 결제 데이터 유출로 고객 약 100명 피해… FT 보도",
+      "published": "2026-12-13 (2시간 전)",
+      "excerpt": "영국 항공사 버진 애틀랜틱에서 결제 데이터 유출 사고가 발생해 고객 약 100명이 피해를 입었다는 파이낸셜타임스 보도.",
+      "link": "https://saveticker.com/news"
+    },
+    {
       "source": "SAVE PICK · 정보",
       "title": "나스닥100 편입/편출",
-      "published": "2026-12-12 (3시간 전)",
+      "published": "2026-12-12 13:14 KST",
       "excerpt": "나스닥100 지수 정기·수시 편입 및 편출 관련 주요 종목(앤트로픽·코어위브 등) 변동 정리.",
       "link": "https://saveticker.com/news"
     },
@@ -14,48 +56,6 @@
       "title": "유가, 미 하원 이란 전쟁 중단 결의안 통과·네타냐후 실각에 급락",
       "published": "2026-12-11 18:01 KST",
       "excerpt": "미국 하원의 이란 전쟁 중단 결의안 통과와 네타냐후 실각 소식이 겹치며 국제 유가가 급락함.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "SAVE PICK · 속보",
-      "title": "[내용 추가] 텍사스 전력망(ERCOT), AI 프로젝트 18건 연기",
-      "published": "2026-12-11 08:26 KST",
-      "excerpt": "텍사스 전력신뢰성위원회(ERCOT)가 전력망 부하 및 계통 연계 여건으로 AI 관련 프로젝트 18건의 일정을 연기함.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "SAVE PICK · 정보",
-      "title": "젠슨 황 사과에도 미 의회 비판 지속…일부 의원 CEO 사퇴 요구",
-      "published": "2026-12-11 08:23 KST",
-      "excerpt": "엔비디아 젠슨 황 CEO의 사과에도 불구하고 대중국 첨단 칩 수출 이슈와 관련해 미 의회 일각의 비판과 사퇴 요구가 이어짐.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "SAVE PICK · 속보",
-      "title": "엔비디아 10-Q 분기보고서 (세부내용)",
-      "published": "2026-12-11 06:47 KST",
-      "excerpt": "엔비디아가 제출한 10-Q 분기보고서 내 실적·내부통제·수출 규제 관련 세부 공시 내용.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "로이터",
-      "title": "WSJ 보도: 소프트뱅크, 앨리스 황과의 연관 가능성에 데이터센터 스타트업 스카이볼트 매각",
-      "published": "2026-12-12 (2시간 전)",
-      "excerpt": "소프트뱅크가 앨리스 황과의 연관 가능성을 둘러싼 우려 속에서 데이터센터 스타트업 스카이볼트를 매각했다는 WSJ 보도.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "로이터 · 속보",
-      "title": "미 무역대표부: 멕시코 제조업 관행, 무역법 301조에 따라 조치 가능",
-      "published": "2026-12-12 (2시간 전)",
-      "excerpt": "미국 무역대표부(USTR)가 구조적 과잉 생산능력과 관련해 멕시코 제조업 관행이 무역법 301조 조치 대상이 될 수 있다고 판정함.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "로이터",
-      "title": "미국 검찰, 건강보험 임원 살해 혐의로 맨지오니에 종신형 구형",
-      "published": "2026-12-12 (1시간 전)",
-      "excerpt": "미국 검찰이 유나이티드헬스 그룹 임원 살해 혐의로 기소된 루이지 맨지오니에게 종신형을 구형함.",
       "link": "https://saveticker.com/news"
     }
   ]
