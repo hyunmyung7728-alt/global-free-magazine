@@ -1,40 +1,54 @@
 {
-  "updated_at": "2026-12-13T07:47:00Z",
+  "updated_at": "2026-12-13T16:47:00Z",
   "source": "https://saveticker.com/news",
   "items": [
     {
-      "source": "로이터 · 속보",
-      "title": "[2보] FT 보도: 아스트라제네카, 비만·희귀질환 치료제 기업 리듬 파마슈티컬스를 100억 달러에 인수하는 계약 임박",
-      "published": "2026-12-13 (1~2시간 전)",
-      "excerpt": "아스트라제네카가 비만·희귀질환 바이오테크 기업 리듬 파마슈티컬스(Rhythm Pharmaceuticals)를 100억 달러 규모에 인수하는 계약이 임박했다고 파이낸셜타임스(FT)가 보도함.",
-      "link": "https://saveticker.com/news"
+      "source": "로이터",
+      "title": "[2보] 연준 카시카리 총재, AI 업계가 거품이라는 징후를 보고 있지 않다고 밝혀",
+      "published": "2026-12-14 (4~25분 전)",
+      "excerpt": "닐 카시카리 미니애폴리스 연은 총재가 CBS 인터뷰에서 AI 산업이 '완전한 거품'이라는 징후가 현재 보이지 않는다고 밝힘.",
+      "link": "https://saveticker.com/news?label_group=3"
     },
     {
       "source": "로이터",
-      "title": "[3보] WSJ 보도: 펩시코 이사회, 라구아르타 CEO를 대체할 후보들 검토 예정",
-      "published": "2026-12-13 (8시간 전)",
-      "excerpt": "펩시코(PepsiCo) 이사회가 라몬 라구아르타 CEO 후임 후보들을 검토할 예정이라고 월스트리트저널(WSJ)이 보도함.",
-      "link": "https://saveticker.com/news"
+      "title": "[2보] 미 무역대표부 수장, 베트남이 미국산 산업재 관세를 0으로 인하할 것이라고 밝혀",
+      "published": "2026-12-14 (52분 전)",
+      "excerpt": "미국 무역대표부(USTR) 수장이 베트남이 미국산 산업재에 대한 관세를 0%로 인하할 것이라고 밝힘.",
+      "link": "https://saveticker.com/news?label_group=3"
     },
     {
-      "source": "로이터 · 속보",
-      "title": "캐나다-인도 포괄적 자유무역협정 협상 마무리… 교역 95% 초과 관세 인하·철폐",
-      "published": "2026-12-13 (9시간 전)",
-      "excerpt": "캐나다 카니 총리가 인도와의 포괄적 자유무역협정 협상 마무리를 밝히며 양국 교역의 95% 초과 품목 관세 인하·철폐 및 2030년 교역액 700억 캐나다달러 목표를 제시함.",
+      "source": "로이터",
+      "title": "Axios 보도: Visa CEO, 비즈니스 라운드테이블 의장으로 선출",
+      "published": "2026-12-14 (49분 전)",
+      "excerpt": "비자(Visa) CEO가 미국 주요 기업 대표 단체인 비즈니스 라운드테이블(Business Roundtable) 의장으로 선출됐다고 악시오스(Axios)가 보도함.",
+      "link": "https://saveticker.com/news?label_group=3"
+    },
+    {
+      "source": "로이터",
+      "title": "[해설] 이번 주 G20 정상회의에서 무엇을 기대할 수 있나",
+      "published": "2026-12-14 (1시간 전)",
+      "excerpt": "이번 주 플로리다에서 열리는 G20 정상회의의 주요 의제와 통상·지정학 관전 포인트 해설.",
+      "link": "https://saveticker.com/news?label_group=3"
+    },
+    {
+      "source": "파이낸셜주스 · 속보",
+      "title": "시진핑-트럼프 마이애미 회담 앞두고 미·중 AI 대화 교착: FT",
+      "published": "2026-12-14 (2시간 전)",
+      "excerpt": "마이애미 미·중 정상회담을 앞두고 양국 간 AI 관련 대화가 교착 상태에 빠졌다고 파이낸셜타임스(FT)가 보도함.",
       "link": "https://saveticker.com/news"
     },
     {
       "source": "파이낸셜주스 · 속보",
-      "title": "예멘 후티 반군, 사우디 제다 항구·리야드 금융 허브 등 공격 주장… 사우디 측 즉각 확인 없어",
-      "published": "2026-12-13 (11시간 전)",
-      "excerpt": "예멘 후티 반군이 사우디아라비아 제다 항구와 리야드 금융 허브 등을 공격했다고 주장했으나 사우디 측의 즉각적인 확인은 나오지 않음.",
+      "title": "사우디 국방장관, 트럼프 대통령 만나 이란 긴장 완화 촉구: 악시오스",
+      "published": "2026-12-14 (42분 전)",
+      "excerpt": "사우디아라비아 국방장관이 트럼프 대통령을 만나 이란과의 긴장 완화를 촉구했다고 악시오스(Axios)가 보도함.",
       "link": "https://saveticker.com/news"
     },
     {
       "source": "파이낸셜주스 · 속보",
-      "title": "마이크로소프트, Microsoft 365 데스크톱 클라이언트 로그인 문제 해결",
-      "published": "2026-12-13 03:19 KST",
-      "excerpt": "마이크로소프트가 사용자 확인을 거쳐 Microsoft 365 데스크톱 클라이언트의 로그인 장애 문제를 해결했다고 공지함.",
+      "title": "레드랜즈 아마존 직원들, 팀스터스 노조 결성 운동 시작",
+      "published": "2026-12-14 (1시간 전)",
+      "excerpt": "미국 레드랜즈 지역 아마존(Amazon) 물류센터 직원들이 팀스터스(Teamsters) 노조 결성 운동을 시작함.",
       "link": "https://saveticker.com/news"
     },
     {
@@ -42,20 +56,6 @@
       "title": "2026년 12월 3주 차 주요 일정",
       "published": "2026-12-13 00:05 KST",
       "excerpt": "2026년 12월 3주 차 글로벌 증시 및 주요 경제 지표·이벤트 일정 정리.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "SAVE PICK · 정보",
-      "title": "나스닥100 편입/편출",
-      "published": "2026-12-12 13:14 KST",
-      "excerpt": "나스닥100 지수 편입 및 편출 관련 주요 종목(앤트로픽·코어위브 등) 정리.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "SAVE PICK · 속보",
-      "title": "텍사스 전력망(ERCOT), AI 프로젝트 18건 연기",
-      "published": "2026-12-12 08:26 KST",
-      "excerpt": "텍사스 전력망 운영기관 ERCOT에서 전력망 병목으로 인해 AI 데이터센터 관련 프로젝트 18건이 연기됨.",
       "link": "https://saveticker.com/news"
     }
   ]
