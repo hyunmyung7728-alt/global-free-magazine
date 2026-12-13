@@ -4,7 +4,7 @@ date: 2026-12-13 13:05
 category: "Weekly Issues"
 summary: "Sixteen briefs this week, one conclusion: AI's binding constraint has moved from chips to power, credit, and trust. The five developments that will set the tone for the next quarter, ranked by market and industry impact."
 tags: [weekly wrap, AI infrastructure, Federal Reserve, Nvidia, cybersecurity, credit markets]
-image: "/assets/covers/pool/datacenter-01.png"
+image: "/assets/covers/2026-12-13-weekly-market-wrap-dec-week-2.png"
 featured: true
 ---
 
