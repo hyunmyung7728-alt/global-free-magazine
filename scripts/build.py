@@ -660,9 +660,36 @@ def feed_item(post: dict) -> str:
       </article>"""
 
 
+def weekly_widget(posts: list[dict]) -> str:
+    picks = [p for p in posts if p["category"]["slug"] == "weekly-issues"][:TRENDING_SIZE]
+    if not picks:
+        return ""
+    items = "\n".join(
+        f"""          <li class="trend-item">
+            <a class="trend-link" href="{esc(site_path(f'/posts/{p["slug"]}/'))}">
+              <span class="trend-thumb"><img src="{esc(site_path(post_cover(p)))}" alt="" loading="lazy"></span>
+              <span class="trend-title">{esc(p['title'])}</span>
+            </a>
+          </li>"""
+        for p in picks
+    )
+    return f"""      <section class="widget">
+        <div class="widget-head">
+          <h3 class="widget-title">Weekly Issues</h3>
+          <a class="widget-more" href="{esc(site_path('/category/weekly-issues/'))}">All →</a>
+        </div>
+        <div class="widget-body">
+          <ol class="trend-list">
+{items}
+          </ol>
+        </div>
+      </section>"""
+
+
 def trending_widget(posts: list[dict]) -> str:
-    featured = [p for p in posts if p["featured"]]
-    rest = [p for p in posts if not p["featured"]]
+    daily = [p for p in posts if p["category"]["slug"] != "weekly-issues"]
+    featured = [p for p in daily if p["featured"]]
+    rest = [p for p in daily if not p["featured"]]
     picks = (featured + rest)[:TRENDING_SIZE]
     if not picks:
         return ""
@@ -1133,6 +1160,7 @@ def market_widget() -> str:
 def sidebar(posts: list[dict]) -> str:
     ad = ad_block(ADSENSE_SLOT_SIDEBAR)
     return f"""    <aside class="sidebar">
+{weekly_widget(posts)}
 {trending_widget(posts)}
 {market_widget()}
       <section class="widget">
