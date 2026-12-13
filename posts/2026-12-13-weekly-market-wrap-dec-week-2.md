@@ -1,7 +1,7 @@
 ---
-title: "Weekly Market Wrap: Top 5 Forces Reshaping AI & Global Markets (Dec 7–13, 2026)"
+title: "Dec Week 2: Top 5 Issues Summary"
 date: 2026-12-13 13:05
-category: "Markets · Finance"
+category: "Weekly Issues"
 summary: "Sixteen briefs this week, one conclusion: AI's binding constraint has moved from chips to power, credit, and trust. The five developments that will set the tone for the next quarter, ranked by market and industry impact."
 tags: [weekly wrap, AI infrastructure, Federal Reserve, Nvidia, cybersecurity, credit markets]
 image: "/assets/covers/pool/datacenter-01.png"

@@ -28,6 +28,12 @@
       "slug": "market-analysis",
       "color": "#7c3aed",
       "description": "What the market is pricing right now, seen through value chains, earnings, and flows."
+    },
+    {
+      "name": "Weekly Issues",
+      "slug": "weekly-issues",
+      "color": "#d97706",
+      "description": "Every Sunday: the top 5 forces that moved AI, tech, and global markets over the past week, ranked by impact."
     }
   ]
 }
