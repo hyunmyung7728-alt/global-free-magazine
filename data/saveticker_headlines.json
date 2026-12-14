@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-13T16:47:00Z",
+  "updated_at": "2026-12-14T07:47:00Z",
   "source": "https://saveticker.com/news",
   "items": [
     {
+      "source": "로이터 · 속보",
+      "title": "이란 해군, 오늘 아침 호르무즈 해협 동쪽에서 해군 기뢰 충돌",
+      "published": "2026-12-14 (55분 전)",
+      "excerpt": "이란 해군이 오늘 아침 호르무즈 해협 동쪽 해상에서 해군 기뢰와 부딪혔다는 속보가 로이터와 파이낸셜주스를 통해 전해짐.",
+      "link": "https://saveticker.com/news?label_group=6"
+    },
+    {
+      "source": "로이터 · 속보",
+      "title": "미국에서 인스타그램·페이스북·왓츠앱 및 메타 광고 관리자 장애",
+      "published": "2026-12-14 (56분 전)",
+      "excerpt": "메타(Meta) 상태 및 장애 페이지에 페이스북 광고 관리자와 왓츠앱 이슈가 공지됐으며, 미국에서 인스타그램·페이스북·뮤즈·왓츠앱 접속 장애가 보고됨.",
+      "link": "https://saveticker.com/news?label_group=6"
+    },
+    {
+      "source": "로이터 · 속보",
+      "title": "마이크로소프트 서비스 상태 페이지, 영향받은 VM 관련 안내",
+      "published": "2026-12-14 (56분 전)",
+      "excerpt": "마이크로소프트(Microsoft) 서비스 상태 페이지에서 영향받은 가상머신(VM) 관련 장애·복구 상황이 공지됨.",
+      "link": "https://saveticker.com/news?label_group=6"
+    },
+    {
       "source": "로이터",
-      "title": "[2보] 연준 카시카리 총재, AI 업계가 거품이라는 징후를 보고 있지 않다고 밝혀",
-      "published": "2026-12-14 (4~25분 전)",
-      "excerpt": "닐 카시카리 미니애폴리스 연은 총재가 CBS 인터뷰에서 AI 산업이 '완전한 거품'이라는 징후가 현재 보이지 않는다고 밝힘.",
+      "title": "[2보] 베트남, 미국 무역 협정 관련 소식 (보잉)",
+      "published": "2026-12-14 (1분 전)",
+      "excerpt": "베트남이 미국과의 무역 협정을 앞두고 보잉(Boeing) 관련 협의를 진행 중이라는 로이터 보도.",
       "link": "https://saveticker.com/news?label_group=3"
     },
     {
       "source": "로이터",
-      "title": "[2보] 미 무역대표부 수장, 베트남이 미국산 산업재 관세를 0으로 인하할 것이라고 밝혀",
-      "published": "2026-12-14 (52분 전)",
-      "excerpt": "미국 무역대표부(USTR) 수장이 베트남이 미국산 산업재에 대한 관세를 0%로 인하할 것이라고 밝힘.",
+      "title": "[2보] 한국, 해외 경쟁사에 맞서는 국내 빅테크·통신 대응",
+      "published": "2026-12-14 (38분 전)",
+      "excerpt": "SK텔레콤·카카오·KT 등 한국 주요 통신·플랫폼 기업들이 해외 경쟁사에 맞서 대응하는 움직임에 대한 로이터 2보.",
       "link": "https://saveticker.com/news?label_group=3"
     },
     {
-      "source": "로이터",
-      "title": "Axios 보도: Visa CEO, 비즈니스 라운드테이블 의장으로 선출",
-      "published": "2026-12-14 (49분 전)",
-      "excerpt": "비자(Visa) CEO가 미국 주요 기업 대표 단체인 비즈니스 라운드테이블(Business Roundtable) 의장으로 선출됐다고 악시오스(Axios)가 보도함.",
-      "link": "https://saveticker.com/news?label_group=3"
+      "source": "로이터 · 속보",
+      "title": "일본 종합상사 이토추·미쓰비시·도쿄전력 관련 소식",
+      "published": "2026-12-14 (44분 전)",
+      "excerpt": "소식통들에 따르면 일본 종합상사 이토추(Itochu)와 미쓰비시(Mitsubishi), 도쿄전력(TEPCO) 관련 논의가 진행 중이라는 로이터 속보.",
+      "link": "https://saveticker.com/news?label_group=6"
     },
     {
       "source": "로이터",
-      "title": "[해설] 이번 주 G20 정상회의에서 무엇을 기대할 수 있나",
+      "title": "[해설] 후쿠시마 제1원전 운영사 도쿄전력(TEPCO)과 KKR·블랙스톤",
+      "published": "2026-12-14 (14분 전)",
+      "excerpt": "후쿠시마 제1원전 운영사 도쿄전력(TEPCO)을 둘러싼 KKR·블랙스톤 등 글로벌 사모펀드 관련 로이터 해설.",
+      "link": "https://saveticker.com/news?label_group=3"
+    },
+    {
+      "source": "파이낸셜주스 · 속보",
+      "title": "엔비디아 중국 파트너 H3C, 칩 구매 관련 속보",
       "published": "2026-12-14 (1시간 전)",
-      "excerpt": "이번 주 플로리다에서 열리는 G20 정상회의의 주요 의제와 통상·지정학 관전 포인트 해설.",
-      "link": "https://saveticker.com/news?label_group=3"
-    },
-    {
-      "source": "파이낸셜주스 · 속보",
-      "title": "시진핑-트럼프 마이애미 회담 앞두고 미·중 AI 대화 교착: FT",
-      "published": "2026-12-14 (2시간 전)",
-      "excerpt": "마이애미 미·중 정상회담을 앞두고 양국 간 AI 관련 대화가 교착 상태에 빠졌다고 파이낸셜타임스(FT)가 보도함.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "파이낸셜주스 · 속보",
-      "title": "사우디 국방장관, 트럼프 대통령 만나 이란 긴장 완화 촉구: 악시오스",
-      "published": "2026-12-14 (42분 전)",
-      "excerpt": "사우디아라비아 국방장관이 트럼프 대통령을 만나 이란과의 긴장 완화를 촉구했다고 악시오스(Axios)가 보도함.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "파이낸셜주스 · 속보",
-      "title": "레드랜즈 아마존 직원들, 팀스터스 노조 결성 운동 시작",
-      "published": "2026-12-14 (1시간 전)",
-      "excerpt": "미국 레드랜즈 지역 아마존(Amazon) 물류센터 직원들이 팀스터스(Teamsters) 노조 결성 운동을 시작함.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "SAVE PICK · 일정",
-      "title": "2026년 12월 3주 차 주요 일정",
-      "published": "2026-12-13 00:05 KST",
-      "excerpt": "2026년 12월 3주 차 글로벌 증시 및 주요 경제 지표·이벤트 일정 정리.",
-      "link": "https://saveticker.com/news"
+      "excerpt": "엔비디아(Nvidia)의 중국 파트너사인 H3C의 칩 구매 관련 속보가 파이낸셜주스를 통해 전해짐.",
+      "link": "https://saveticker.com/news?label_group=6"
     }
   ]
 }
