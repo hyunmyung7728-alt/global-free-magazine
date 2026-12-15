@@ -73,7 +73,8 @@ Writing rules:
 - 'Executive Summary' is four bullets, each with a bold lead-in; 'Market & Industry Implications' contrasts the beneficiary structure with the pressure and risk structure; 'Key Takeaways for Investors' is four to five bullets with specific indicators or calendar checkpoints to watch; 'Bottom Line' is a single blockquote line.
 - In particular, never use figurative or literary flourishes in 'Bottom Line'. Summarize only the core facts and the practical impact, directly, in one sentence. Keep a plain, first-person editorial tone ("looks likely to", "appears to be"), without quotation marks.
 - The body should run 600-750 words (never under 450 words; write 2-3 rich paragraphs in Market & Industry Implications and full 2-sentence bullets in Executive Summary and Key Takeaways). Mention the main outlets you drew on (for example BBC, CNBC, MIT Tech Review, Financial Times) naturally in context to support credibility.
-- The title should be 40-75 characters, analytical, and clickable without being clickbait.
+- The title should be 40-75 characters, concrete, and clickable without being clickbait. For company-focused articles, put the company name and stock ticker (if public) and a key figure upfront (for example, "Oracle (ORCL): Cloud +80% Surge Faces Fresh Earnings Test").
+- Keep political neutrality: when covering Trump statements, Fed/FOMC remarks, or wars/geopolitics, focus strictly on verified policy facts, corporate impact, rates, supply chains, and market figures without partisan commentary.
 - body is Markdown. Do not use tables or code blocks.
 - Write everything in English, in the register of a professional financial and technology publication."""
 
@@ -265,7 +266,14 @@ Today's candidate headlines (newest first, mixed across outlets):
 
 {headline_block}
 
-From the list above, pick the one topic that is **breaking right now (today, just published), drawing the most attention from readers and investors**, and write one analytical article.
+From the list above, select ONE topic following this strict priority order:
+1. **Breaking Major Override (publish when a major headline is present and not already covered in recent articles)**:
+   - Major statements or policy moves by Donald Trump (tariffs, AI/trade, macro policy)
+   - FOMC, Federal Reserve, or Fed Chair interest-rate/monetary policy news
+   - Major wars, military escalations, or geopolitical conflict affecting energy, shipping, or defense markets
+2. **Default (when no major override above is fresher/more urgent)**:
+   - Pick **today's single hottest individual company news** (e.g., Nvidia, Oracle, Tesla, Apple, Microsoft, Anthropic, OpenAI, Samsung, SK Hynix, etc.) — focus on that specific company's catalyst, numbers, and industry impact rather than a broad generic macro essay.
+
 Do not summarize the news. Move through the sequence: why this matters now → what changes in the industry and market → what to watch next.
 Do not copy sentences from any single article. Reconstruct one argument that runs across several headlines.
 Do not use figures you cannot verify; where needed, label uncertainty as an "industry estimate".
@@ -274,13 +282,13 @@ category must be exactly one of: {categories}
 
 Reply only in the JSON format below.
 {{
-  "title": "analytical headline (40-75 characters, no quotes or colon abuse)",
+  "title": "concrete headline (40-75 characters, company+ticker+figure upfront for company news, no quotes or colon abuse)",
   "slug": "english-lowercase-hyphen-slug (3-6 words)",
   "category": "{CATEGORY_NAMES[0] if CATEGORY_NAMES else 'AI · Tech'}",
   "summary": "two-sentence summary for the listing (120-200 characters)",
   "tags": ["tag1", "tag2", "tag3", "tag4"],
   "cover_theme": "security | ai-software | datacenter | semiconductor | economy-trade | mobile-ai",
-  "image_prompt": "Editorial tech/business magazine photography representing this specific article topic, 16:9 widescreen, cinematic studio lighting, ultra sharp, no text, no words, no letters",
+  "image_prompt": "Dark minimalist editorial photography representing the specific company product, architecture, or macro theme (e.g. glowing emerald GPU chip for Nvidia, sleek silver EV for Tesla, marble central bank columns for Fed, maritime oil tankers for conflict), 16:9 widescreen, dramatic studio lighting, ultra sharp, strictly NO company logos, NO real human faces, NO text, NO words, NO letters",
   "body": "Markdown body (## Executive Summary ... ## Market & Industry Implications ... ## Key Takeaways for Investors ... ## Bottom Line)"
 }}"""
 
