@@ -62,6 +62,17 @@ FEEDS = [
 
 REQUIRED_SECTIONS = ["Executive Summary", "Market & Industry Implications", "Key Takeaways for Investors", "Bottom Line"]
 
+# Words too generic to signal that two articles are about the same story.
+GENERIC_TOPIC_WORDS = {
+    "global", "market", "markets", "stock", "stocks", "share", "shares", "investor", "investors",
+    "growth", "outlook", "faces", "risks", "risk", "wins", "wins", "among", "amid", "after",
+    "before", "says", "reports", "surge", "surges", "fall", "falls", "test", "tests", "rate",
+    "rates", "policy", "deal", "deals", "stakes", "shift", "shifts", "world", "year", "years",
+    "next", "nbsp", "this", "that", "with", "from", "into", "over", "more", "than", "what",
+    "when", "where", "will", "could", "would", "should", "their", "there", "these", "those",
+    "sparks", "spark", "pressure", "pressures", "mount", "mounts", "fresh", "first", "again",
+}
+
 SYSTEM_PROMPT = """You are the senior editor of 'Global Free Magazine', an English-language technology and economics insight publication.
 Readers are individual investors and working professionals who want to follow the flow of global technology and capital despite busy schedules. Instead of generic commentary, you point to specific companies, policies, and value-chain cause and effect.
 
@@ -256,8 +267,15 @@ def build_prompt(headlines: list[dict]) -> str:
     headline_block = "\n".join(lines) if lines else "(No headlines collected. Choose one recent structural shift in the industry and write about it.)"
     categories = " / ".join(CATEGORY_NAMES) if CATEGORY_NAMES else "AI · Tech / Global Macro / Markets · Finance"
 
-    recent_titles = existing_titles()[:6]
-    recent_block = "\n".join(f"- {t}" for t in recent_titles) if recent_titles else "(none)"
+    recent = load_recent_posts(7)
+    recent_block = (
+        "\n".join(
+            f"- {p['date']} · {p['title']}" + (f"  [tags: {p['tags']}]" if p["tags"] else "")
+            for p in recent
+        )
+        if recent
+        else "(none)"
+    )
 
     return f"""Recently published articles (choose a new issue that does not overlap with these):
 {recent_block}
@@ -273,6 +291,11 @@ From the list above, select ONE topic following this strict priority order:
    - Major wars, military escalations, or geopolitical conflict affecting energy, shipping, or defense markets
 2. **Default (when no major override above is fresher/more urgent)**:
    - Pick **today's single hottest individual company news** (e.g., Nvidia, Oracle, Tesla, Apple, Microsoft, Anthropic, OpenAI, Samsung, SK Hynix, etc.) — focus on that specific company's catalyst, numbers, and industry impact rather than a broad generic macro essay.
+
+**Hard rule — no repeats with the "Recently published articles" list above**:
+- The event, company, and angle of those articles are already published. Do NOT write about the same company and the same event again, and do not reframe it with different wording (for example: if Tesla's EU assisted-driving / FSD approval already appears in the list, do not write about Tesla's EU assisted-driving or FSD approval, and do not retitle the same approval).
+- Do not repeat a company from those recent articles as the main subject unless the headline is unmistakably a different, new event; prefer a completely different company's or institution's news.
+- When the hottest story of the day is already in that list, skip it and choose another item from today's candidate headlines (for example Donald Trump statements, FOMC/Federal Reserve, war/geopolitics, Nvidia, Oracle, Anthropic, OpenAI, Nasdaq, Apple, Microsoft, Samsung, SK Hynix, or another large-cap earnings/policy item) that has not been covered.
 
 Do not summarize the news. Move through the sequence: why this matters now → what changes in the industry and market → what to watch next.
 Do not copy sentences from any single article. Reconstruct one argument that runs across several headlines.
@@ -382,7 +405,7 @@ def validate(data: dict) -> tuple[bool, str]:
 
 def existing_titles() -> list[str]:
     titles = []
-    for path in POSTS_DIR.glob("*.md"):
+    for path in sorted(POSTS_DIR.glob("*.md"), reverse=True):
         try:
             head = path.read_text(encoding="utf-8")[:600]
         except OSError:
@@ -391,6 +414,75 @@ def existing_titles() -> list[str]:
         if match:
             titles.append(normalize_title(match.group(1).strip().strip("'\"")))
     return titles
+
+
+def frontmatter_value(head: str, key: str) -> str:
+    match = re.search(rf"^{key}:\s*(.+)$", head, re.M)
+    return match.group(1).strip().strip("'\"") if match else ""
+
+
+def load_recent_posts(limit: int = 7) -> list[dict]:
+    """Most recently published posts, newest first (file names are date-prefixed)."""
+    posts: list[dict] = []
+    for path in sorted(POSTS_DIR.glob("*.md"), reverse=True):
+        if not re.match(r"^\d{4}-\d{2}-\d{2}-", path.name):
+            continue
+        try:
+            head = path.read_text(encoding="utf-8")[:900]
+        except OSError:
+            continue
+        title = frontmatter_value(head, "title")
+        if not title:
+            continue
+        posts.append(
+            {
+                "stem": path.stem,
+                "date": path.name[:10],
+                "title": title,
+                "tags": frontmatter_value(head, "tags").strip("[]"),
+                "summary": frontmatter_value(head, "summary"),
+            }
+        )
+        if len(posts) >= limit:
+            break
+    return posts
+
+
+def topic_tokens(text: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", (text or "").lower())
+    return {w for w in words if len(w) >= 4 and w not in GENERIC_TOPIC_WORDS}
+
+
+def principal_entity(title: str) -> str:
+    """Leading proper noun of a headline (usually the company), lowercased."""
+    head = (title or "").split(":")[0]
+    match = re.search(r"[A-Z][A-Za-z0-9&.\-]{2,}", head)
+    return match.group(0).lower() if match else ""
+
+
+def find_recent_duplicate(data: dict, recent: list[dict], window: int = 5) -> dict | None:
+    """Return the recent post that covers the same company+story, if any."""
+    title = str(data.get("title") or "")
+    if not title:
+        return None
+    tags = " ".join(str(t) for t in (data.get("tags") or []))[:300]
+    my_tokens = topic_tokens(f"{title} {tags}")
+    my_entity = principal_entity(title)
+    my_norm = normalize_title(title)
+    for post in recent[:window]:
+        if normalize_title(post["title"]) == my_norm:
+            return post
+        their_tokens = topic_tokens(f"{post['title']} {post.get('tags', '')}")
+        shared = my_tokens & their_tokens
+        entity_hit = bool(my_entity) and (my_entity in post["title"].lower())
+        if entity_hit:
+            # Same company: a duplicate when any other topic word is shared too.
+            entity_words = topic_tokens(my_entity)
+            if len(shared - entity_words) >= 1:
+                return post
+        elif len(shared) >= 3:
+            return post
+    return None
 
 
 def recent_images(limit: int = 1000) -> set[str]:
@@ -522,17 +614,31 @@ def main() -> int:
     headlines = collect_headlines()
     prompt = build_prompt(headlines)
 
+    recent = load_recent_posts(7)
     data = None
-    for attempt in range(2):
-        log(f"2) Gemini draft attempt {attempt + 1}/2")
-        candidate = call_gemini(prompt if attempt == 0 else prompt + "\n\nThe previous response did not match the required format. Include exactly the four subheads and output JSON only.")
+    retry_note = ""
+    for attempt in range(3):
+        log(f"2) Gemini draft attempt {attempt + 1}/3")
+        candidate = call_gemini(prompt + retry_note)
         if not candidate:
+            retry_note = "\n\nThe previous response did not match the required format. Include exactly the four subheads and output JSON only."
             continue
         ok, reason = validate(candidate)
-        if ok:
-            data = candidate
-            break
-        log(f"  · validation failed: {reason}")
+        if not ok:
+            log(f"  · validation failed: {reason}")
+            retry_note = "\n\nThe previous response did not match the required format. Include exactly the four subheads and output JSON only."
+            continue
+        duplicate = find_recent_duplicate(candidate, recent)
+        if duplicate:
+            log(f"  · rejected as duplicate of recent post [{duplicate['stem']}]: {duplicate['title']}")
+            retry_note = (
+                "\n\nThe previous response repeated an already published article and was rejected: "
+                f"\"{candidate.get('title', '')}\". It overlaps with \"{duplicate['title']}\" ({duplicate['date']}), which is already published. "
+                "Choose a clearly different topic — a different company or institution and a different event — and answer in JSON only."
+            )
+            continue
+        data = candidate
+        break
 
     if not data:
         log("Article generation failed. Nothing published today.")
