@@ -4,7 +4,7 @@ date: 2026-12-16 01:54
 category: AI · Tech
 summary: "Tesla gains European Union approval for its assisted driving system, opening a fresh path for software monetization across global automotive markets."
 tags: [Tesla, TSLA, Autonomous Driving, EV Software, EU Markets]
-image: "/assets/covers/pool/ai-software-01.png"
+image: "/assets/covers/2026-12-16-tesla-eu-assisted-driving-approval.png"
 featured: false
 ---
 ## Executive Summary
