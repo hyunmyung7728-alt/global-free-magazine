@@ -1,62 +1,62 @@
 {
-  "updated_at": "2026-12-15T12:50:00Z",
+  "updated_at": "2026-12-15T16:47:00Z",
   "source": "https://saveticker.com/news",
   "items": [
     {
-      "source": "SAVE PICK · 속보",
-      "title": "테슬라 \"EU 회원국, FSD 승인 표결 통과\"",
-      "published": "2026-12-15 (2시간 전)",
-      "excerpt": "테슬라가 EU 회원국 표결에서 FSD(완전자율주행) 승인이 통과됐다고 밝힘. 세이브티커 오늘 주요뉴스에서 SAVE PICK·속보로 선정된 유럽 자율주행 규제 관련 핵심 헤드라인.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "SAVE PICK · 실적",
-      "title": "오라클 - 실적발표",
-      "published": "2026-12-15 (06:09 KST)",
-      "excerpt": "오라클 실적 발표. SAVE PICK '실적' 태그 기사로, 이번 주 미국 기술주 실적 시즌의 핵심 이벤트 중 하나로 다뤄짐.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "SAVE PICK · 정보",
-      "title": "나스닥100 편입/편출",
-      "published": "2026-12-15 (13:14 KST)",
-      "excerpt": "나스닥100 지수 정기 편입·편출 종목 정리. 앤트로픽·코어위브 등이 관련 종목으로 태그된 SAVE PICK 기사.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "SAVE PICK · 정보",
-      "title": "앤트로픽 CEO \"출시를 포기할 정도로 위험한 AI 모델은 없다\"",
-      "published": "2026-12-15 (15:22 KST)",
-      "excerpt": "앤트로픽 CEO가 '출시를 포기할 정도로 위험한 AI 모델은 없다'고 발언. AI 안전성·출시 정책에 대한 입장으로 SAVE PICK 주요뉴스에 선정.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "SAVE PICK · 정보",
-      "title": "오픈AI 신형 AI 모델 순항…성능·비용 경쟁력 입증",
-      "published": "2026-12-15 (15:35 KST)",
-      "excerpt": "오픈AI의 신형 AI 모델이 성능과 비용 경쟁력에서 순항하고 있다는 평가가 SAVE PICK 주요뉴스로 다뤄짐.",
-      "link": "https://saveticker.com/news"
-    },
-    {
-      "source": "로이터 · 속보",
-      "title": "인도 무역 당국자: 120억 달러 규모 철강·알루미늄 인도 수출품, 232조에 따른 관세 계속 직면",
-      "published": "2026-12-15 (3분 전)",
-      "excerpt": "인도 무역 당국자가 120억 달러 규모의 철강·알루미늄 관련 인도 수출품이 다른 국가들과 마찬가지로 미국 232조에 따른 관세를 계속 부담한다고 밝힘(헤드라인 2건).",
-      "link": "https://saveticker.com/news?label_group=6"
+      "source": "SAVE PICK · 경제지표",
+      "title": "11월 PPI 전년 대비 5.7% 상승…서비스 물가 반등",
+      "published": "2026-12-16 (3시간 전)",
+      "excerpt": "세이브티커 SAVE PICK 경제지표 헤드라인. 11월 미국 PPI가 전년 대비 5.7% 상승했고 서비스 물가가 반등한 것으로 전해짐. 같은 날 '11월 PPI 데이터에서 PCE 계산에 포함되는 항목들' 기사도 SAVE PICK에 함께 올라 물가 재가속 논의의 핵심 재료가 됨.",
+      "link": "https://saveticker.com/news?label_group=2"
     },
     {
       "source": "로이터 · 시황/분석",
-      "title": "[외환] 잇따른 중앙은행 회의를 앞두고 달러 상승",
-      "published": "2026-12-15 (6분 전)",
-      "excerpt": "잇따른 주요 중앙은행 회의를 앞두고 달러가 상승. 로이터 외환 시황/분석 헤드라인.",
+      "title": "[귀금속] 인플레이션 우려로 연준 금리 인상 베팅이 계속 살아 있는 가운데 금값 상승폭 축소",
+      "published": "2026-12-16 (01:45 KST 무렵)",
+      "excerpt": "로이터 시황/분석 헤드라인. 인플레이션 우려가 이어지며 연준 금리 인상 쪽 베팅이 살아 있고, 그 영향으로 금값이 상승폭을 줄였다는 시장 분석. PPI 서비스 물가 반등과 맞물려 금리 경로 불확실성을 보여주는 대목.",
       "link": "https://saveticker.com/news?label_group=3"
     },
     {
+      "source": "SAVE PICK · 정보",
+      "title": "트럼프, \"AI에 대한 과도한 규제에는 반대하지만, 일부 규제는 필요할 수 있다\"",
+      "published": "2026-12-16 (4분 전)",
+      "excerpt": "트럼프 대통령이 AI에 대한 과도한 규제에는 반대하지만 일부 규제는 필요할 수 있다는 취지로 발언. SAVE PICK 정보 태그로 올라온 AI 규제 방향 관련 헤드라인.",
+      "link": "https://saveticker.com/news?label_group=2"
+    },
+    {
+      "source": "SAVE PICK · 정보",
+      "title": "엔비디아의 AI 칩 임대 전략, 회계 처리 방식이 실적 좌우",
+      "published": "2026-12-16 (2시간 전)",
+      "excerpt": "엔비디아의 AI 칩 임대 전략에서 회계 처리 방식이 실적을 좌우할 수 있다는 분석이 SAVE PICK 정보로 선정. AI 인프라 매출의 인식 방식과 실적 해석을 둘러싼 논점.",
+      "link": "https://saveticker.com/news?label_group=2"
+    },
+    {
+      "source": "SAVE PICK · 정보",
+      "title": "트럼프, 아시아·유럽 잇는 ‘트럼프 무역로’ 확대 발표",
+      "published": "2026-12-16 (51분 전)",
+      "excerpt": "트럼프 대통령이 아시아와 유럽을 잇는 이른바 '트럼프 무역로'를 확대한다고 발표. SAVE PICK 정보 태그로 다뤄진 통상·물류 노선 관련 헤드라인.",
+      "link": "https://saveticker.com/news?label_group=2"
+    },
+    {
+      "source": "SAVE PICK · 정보",
+      "title": "트럼프, 이란 군사작전 제한 시 국방수권법 거부권 행사 가능성 시사",
+      "published": "2026-12-15 (15:46 KST)",
+      "excerpt": "트럼프 대통령이 이란에 대한 군사작전을 제한하는 내용이 담길 경우 국방수권법(NDAA)에 거부권을 행사할 가능성을 시사. SAVE PICK 정보로 선정된 중동 지정학·국방 예산 관련 헤드라인.",
+      "link": "https://saveticker.com/news?label_group=2"
+    },
+    {
+      "source": "SAVE PICK · 정보",
+      "title": "리치먼드 연은 총재 “사이버 공격·전산 장애, 미 경제의 새로운 취약성”",
+      "published": "2026-12-15 (6시간 전)",
+      "excerpt": "리치먼드 연방준비은행 총재가 사이버 공격과 전산 장애를 미국 경제의 새로운 취약성으로 지목. SAVE PICK 정보 태그로 올라온 금융·인프라 리스크 관련 발언.",
+      "link": "https://saveticker.com/news?label_group=2"
+    },
+    {
       "source": "로이터 · 속보",
-      "title": "시리아 통신 규제 당국, 스페이스X에 스타링크 위성 인터넷 서비스 제공 허가 - 국영 TV",
-      "published": "2026-12-15 (34분 전)",
-      "excerpt": "시리아 통신 규제 당국이 스페이스X에 시리아 내 스타링크 위성 인터넷 서비스 제공을 허가했다고 국영 TV가 보도. 로이터 속보.",
-      "link": "https://saveticker.com/news?label_group=6"
+      "title": "유가 선물 하락세 이어져, 수요 우려가 공급 위협을 웃돌며 브렌트유 배럴당 2달러 하락해 4개월 만의 최저치",
+      "published": "2026-12-16 (18분 전)",
+      "excerpt": "로이터 속보. 수요 우려가 공급 차질 우려를 웃돌면서 브렌트유가 배럴당 2달러 하락해 4개월 만의 최저치를 기록했다는 유가 시황.",
+      "link": "https://saveticker.com/news?label_group=3"
     }
   ]
 }
