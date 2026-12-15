@@ -4,7 +4,7 @@ date: 2026-12-16 07:55
 category: Markets · Finance
 summary: "Oracle shares surge 10 percent on strong cloud momentum while New York Fed President Williams points to ongoing rate hike considerations."
 tags: [Oracle, ORCL, Federal Reserve, Cloud Computing]
-image: "/assets/covers/pool/datacenter-01.png"
+image: "/assets/covers/2026-12-16-oracle-cloud-momentum-fed-rates.png"
 featured: false
 ---
 ## Executive Summary
