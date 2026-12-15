@@ -457,17 +457,20 @@ def write_post(data: dict, today: datetime) -> Path:
         image_path = f"/assets/covers/{stem}.png"
     else:
         used = recent_images(1000)
+        recent_used = recent_images(8)
         cover_theme = str(data.get("cover_theme") or "").strip().lower()
         pool_dir = BASE_DIR / "assets" / "covers" / "pool"
         pool_themed = [f"/assets/covers/pool/{p.name}" for p in sorted(pool_dir.glob(f"{cover_theme}-*.png"))] if pool_dir.exists() and cover_theme else []
         pool_all = [f"/assets/covers/pool/{p.name}" for p in sorted(pool_dir.glob("*.png"))] if pool_dir.exists() else []
         root_all = [f"/assets/covers/{p.name}" for p in sorted((BASE_DIR / "assets" / "covers").glob("*.png"))]
         candidates = [c for c in (pool_themed + pool_all + root_all) if c not in used]
+        if not candidates:
+            candidates = [c for c in (pool_themed + pool_all + root_all) if c not in recent_used]
         if candidates:
             image_path = candidates[0]
         else:
             preferred = COVER_MAP.get(cover_theme, "")
-            image_path = preferred if (preferred and preferred not in used) else "/assets/covers/2026-12-07-ai-agent-software-pricing.png"
+            image_path = preferred if (preferred and preferred not in recent_used) else "/assets/covers/2026-12-07-ai-agent-software-pricing.png"
 
     frontmatter = [
         "---",
