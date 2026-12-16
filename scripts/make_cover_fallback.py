@@ -154,8 +154,15 @@ base = Image.alpha_composite(base, bokeh)
 
 # --- vignette + grain ------------------------------------------------------
 vig = np.clip(1.15 - 1.05 * (((nx - 0.5) ** 2) / 0.42 + ((ny - 0.48) ** 2) / 0.55), 0, 1)
-arr = np.asarray(base.convert("RGB")).astype(np.float32) * vig[..., None] * 1.06
-noise = rng.normal(0, 4.2, (H, W, 1))
-arr = np.clip(arr + noise, 0, 255)
-Image.fromarray(arr.astype(np.uint8), "RGB").save(OUT, optimize=True)
+arr = np.clip(np.asarray(base.convert("RGB")).astype(np.float32) * vig[..., None] * 1.06, 0, 255)
+out_img = Image.fromarray(arr.astype(np.uint8), "RGB")
+
+# sparse film grain (full-frame noise would bloat the PNG)
+grain = Image.new("L", (W, H), 0)
+gpx = grain.load()
+for _ in range(120000):
+    gpx[int(rng.integers(0, W)), int(rng.integers(0, H))] = int(rng.integers(0, 70))
+grain = grain.filter(ImageFilter.GaussianBlur(0.6))
+out_img = Image.composite(out_img.point(lambda v: min(255, int(v * 1.06) + 4)), out_img, grain)
+out_img.save(OUT, optimize=True)
 print(OUT, (W, H))
