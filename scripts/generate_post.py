@@ -480,7 +480,7 @@ def find_recent_duplicate(data: dict, recent: list[dict], window: int = 5) -> di
             entity_words = topic_tokens(my_entity)
             if len(shared - entity_words) >= 1:
                 return post
-        elif len(shared) >= 3:
+        elif len(shared) >= 4:
             return post
     return None
 
@@ -617,8 +617,8 @@ def main() -> int:
     recent = load_recent_posts(7)
     data = None
     retry_note = ""
-    for attempt in range(3):
-        log(f"2) Gemini draft attempt {attempt + 1}/3")
+    for attempt in range(4):
+        log(f"2) Gemini draft attempt {attempt + 1}/4")
         candidate = call_gemini(prompt + retry_note)
         if not candidate:
             retry_note = "\n\nThe previous response did not match the required format. Include exactly the four subheads and output JSON only."
@@ -630,11 +630,15 @@ def main() -> int:
             continue
         duplicate = find_recent_duplicate(candidate, recent)
         if duplicate:
-            log(f"  · rejected as duplicate of recent post [{duplicate['stem']}]: {duplicate['title']}")
+            log(
+                f"  · rejected draft \"{candidate.get('title', '')}\" as duplicate of recent post "
+                f"[{duplicate['stem']}]: {duplicate['title']}"
+            )
             retry_note = (
                 "\n\nThe previous response repeated an already published article and was rejected: "
                 f"\"{candidate.get('title', '')}\". It overlaps with \"{duplicate['title']}\" ({duplicate['date']}), which is already published. "
-                "Choose a clearly different topic — a different company or institution and a different event — and answer in JSON only."
+                "Choose a clearly different topic — a different company or institution and a different event — and answer in JSON only. "
+                "Prefer the newest candidate headline in the list that is unrelated to every article above."
             )
             continue
         data = candidate
