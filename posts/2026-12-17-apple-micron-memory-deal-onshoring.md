@@ -4,7 +4,7 @@ date: 2026-12-17 01:54
 category: AI · Tech
 summary: "Apple and Micron commit to an $8.5 billion U.S. memory supply agreement, accelerating semiconductor onshoring amid shifting trade and supply chain policies."
 tags: [Apple, APPL, Micron, MU, Semiconductors, Supply Chain]
-image: "/assets/covers/pool/semiconductor-01.png"
+image: "/assets/covers/2026-12-17-apple-micron-memory-deal-onshoring.png"
 featured: false
 ---
 ## Executive Summary
