@@ -8,7 +8,7 @@ image: "/assets/covers/2026-12-16-nvidia-stock-halves-ai-chip-probe.png"
 featured: false
 ---
 ## Executive Summary
-- **Valuation contraction hits hardware**: Nvidia (NVDA) shares have fallen by roughly fifty percent from their October record highs, wiping out nearly $2.9 trillion in market value as hardware trade scrutiny intensifies.
+- **Valuation contraction hits hardware**: Nvidia (NVDA) shares have roughly halved from their October record highs, according to the Financial Times, as hardware trade scrutiny intensifies.
 - **Leadership and supply concentration**: Lawmakers and market analysts are openly questioning whether heavy operational dependence on CEO Jensen Huang creates structural vulnerabilities for the enterprise.
 - **Geopolitical headwinds mount**: The latest Financial Times reporting reveals that broader US-China competition and unfolding governance investigations are abruptly altering the valuation multiple for AI infrastructure leaders.
 - **Macro credit friction**: Surrounding leveraged loan pressures and shifting central bank liquidity paths compound the risk profile for capital-intensive artificial intelligence deployers.
