@@ -4,7 +4,7 @@ date: 2026-12-16 21:56
 category: AI · Tech
 summary: "Nvidia shares shed half their record value as governance inquiries and chip supply concentration risks collide with escalating US-China trade pressures."
 tags: [Nvidia, NVDA, Semiconductors, Artificial Intelligence]
-image: "/assets/covers/pool/semiconductor-01.png"
+image: "/assets/covers/2026-12-16-nvidia-stock-halves-ai-chip-probe.png"
 featured: false
 ---
 ## Executive Summary
