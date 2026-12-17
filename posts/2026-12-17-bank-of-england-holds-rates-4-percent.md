@@ -4,7 +4,7 @@ date: 2026-12-17 21:47
 category: Global Macro
 summary: "The Bank of England surprises markets by holding rates at 4% while US officials signal continued tightening, sharpening global policy divergence."
 tags: [Bank of England, Federal Reserve, Interest Rates, Global Macro]
-image: "/assets/covers/pool/economy-trade-01.png"
+image: "/assets/covers/2026-12-17-bank-of-england-holds-rates-4-percent.png"
 featured: false
 ---
 Global monetary policy entered a pronounced divergence as central banks balance domestic price pressures against shifting commodity costs and labor market conditions. Reporting from Bloomberg and the Financial Times highlights that the Bank of England's Monetary Policy Committee voted 5 to 4 to hold borrowing costs at 4 percent, defying consensus forecasts of an immediate increase following recent declines in oil prices. Meanwhile, commentary from Federal Reserve officials tracked by CNBC indicates a continued hawkish trajectory for US interest rates heading into 2027. This asynchronous policy path underscores how regional economic conditions are pulling major central banks in opposing directions.
