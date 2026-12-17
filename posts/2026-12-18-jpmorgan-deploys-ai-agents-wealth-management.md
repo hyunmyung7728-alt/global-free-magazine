@@ -4,7 +4,7 @@ date: 2026-12-18 01:51
 category: AI · Tech
 summary: "JPMorgan is integrating advanced AI agents across its wealth management division, deploying over 25 automated agents per advisor to scale operations."
 tags: [JPMorgan, JPM, Artificial Intelligence, Banking, Wealth Management]
-image: "/assets/covers/pool/ai-software-01.png"
+image: "/assets/covers/2026-12-18-jpmorgan-deploys-ai-agents-wealth-management.png"
 featured: false
 ---
 ## Executive Summary
