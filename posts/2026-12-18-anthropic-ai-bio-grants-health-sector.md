@@ -4,7 +4,7 @@ date: 2026-12-18 17:38
 category: AI · Tech
 summary: "Anthropic's massive grant allocation for biological AI discoveries shifts institutional focus toward computational medicine and clinical translation risks."
 tags: [Anthropic, Artificial Intelligence, Biotech, Healthcare, Venture Capital]
-image: "/assets/covers/pool/ai-software-01.png"
+image: "/assets/covers/2026-12-18-anthropic-ai-bio-grants-health-sector.png"
 featured: false
 ---
 ## Executive Summary
