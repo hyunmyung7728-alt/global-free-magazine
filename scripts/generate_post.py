@@ -81,10 +81,12 @@ Writing rules:
 - Do not advise when to buy or sell any specific security. This is not investment advice; offer a framework for judgment together with the opposing scenario (risk).
 - Keep sentences short and clear. Three to five sentences per paragraph. Avoid boilerplate openings ("AI is advancing") and translationese; land the central issue in the first sentence.
 - Use exactly these four subheads, in this order: '## Executive Summary', '## Market & Industry Implications', '## Key Takeaways for Investors', '## Bottom Line'.
-- 'Executive Summary' is four bullets, each with a bold lead-in; 'Market & Industry Implications' contrasts the beneficiary structure with the pressure and risk structure; 'Key Takeaways for Investors' is four to five bullets with specific indicators or calendar checkpoints to watch; 'Bottom Line' is a single blockquote line.
+- 'Executive Summary' is four bullets, each with a bold lead-in; the first bullet's opening sentence must lead with the same concrete keyword combination as the title (company, ticker, product/event, key figure). 'Market & Industry Implications' contrasts the beneficiary structure with the pressure and risk structure; 'Key Takeaways for Investors' is four to five bullets with specific indicators or calendar checkpoints to watch; 'Bottom Line' is a single blockquote line.
 - In particular, never use figurative or literary flourishes in 'Bottom Line'. Summarize only the core facts and the practical impact, directly, in one sentence. Keep a plain, first-person editorial tone ("looks likely to", "appears to be"), without quotation marks.
 - The body should run 600-750 words (never under 450 words; write 2-3 rich paragraphs in Market & Industry Implications and full 2-sentence bullets in Executive Summary and Key Takeaways). Mention the main outlets you drew on (for example BBC, CNBC, MIT Tech Review, Financial Times) naturally in context to support credibility.
-- The title should be 40-75 characters, concrete, and clickable without being clickbait. For company-focused articles, put the company name and stock ticker (if public) and a key figure upfront (for example, "Oracle (ORCL): Cloud +80% Surge Faces Fresh Earnings Test").
+- SEO keyword rule (mandatory — most readers arrive from Google): the title, the summary (meta description), and the first Executive Summary bullet must lead with the concrete keyword combination a US or global investor would actually type into Google: company name, stock ticker in parentheses if public, the specific product/service/event name, and the key number. Put that combination in the first 3-7 words of the title, and open the first sentence of the summary and the first Executive Summary bullet with the same terms, naturally.
+- Title: 40-75 characters, concrete, clickable without being clickbait, with no quotes or colon abuse. Start with the keyword combination — for example "Google (GOOGL) Gemini Helium API Pricing Cuts Coding Costs 30%", "Anthropic $100M AI Bio Grants Reshape Health R&D", "Nvidia (NVDA) AI Chip Probe Halves Stock on Supply Concentration". Never lead with vague framing ("The Real Battleground", "When AI..."), rhetorical questions, or puns, and never bury the company, ticker, or product at the end of the title.
+- Summary (120-200 characters, two sentences, used both as the article lead paragraph and the Google meta description): sentence 1 opens with the same keyword combination and states the news; sentence 2 states the concrete consequence. No generic lead-ins.
 - Keep political neutrality: when covering Trump statements, Fed/FOMC remarks, or wars/geopolitics, focus strictly on verified policy facts, corporate impact, rates, supply chains, and market figures without partisan commentary.
 - body is Markdown. Do not use tables or code blocks.
 - Write everything in English, in the register of a professional financial and technology publication."""
@@ -303,16 +305,22 @@ Do not use figures you cannot verify; where needed, label uncertainty as an "ind
 
 category must be exactly one of: {categories}
 
+**SEO keyword rule (mandatory — most readers find us through Google)**:
+- Title: put the concrete search keyword combination (company name, ticker, product/service/event name, key figure) in the first 3-7 words — for example "Google (GOOGL) Gemini Helium API Pricing Cuts Coding Costs 30%" or "Anthropic $100M AI Bio Grants Reshape Health R&D" — then add the specific angle. No vague openings, puns, rhetorical questions, or quotes.
+- summary (the meta description and the article's first paragraph): sentence 1 must open with the same keyword combination and state the news; sentence 2 gives the concrete consequence.
+- body: the first bullet under '## Executive Summary' must open with the same keyword combination in its first sentence.
+- Use exact company names, tickers, product names, and figures from the sources; never invent a ticker or number.
+
 Reply only in the JSON format below.
 {{
-  "title": "concrete headline (40-75 characters, company+ticker+figure upfront for company news, no quotes or colon abuse)",
+  "title": "SEO-first headline (40-75 chars): starts with the concrete keyword combination — company + ticker + product/event + key number — in the first 3-7 words, then the specific angle; no vague preamble, quotes, or colon abuse",
   "slug": "english-lowercase-hyphen-slug (3-6 words)",
   "category": "{CATEGORY_NAMES[0] if CATEGORY_NAMES else 'AI · Tech'}",
-  "summary": "two-sentence summary for the listing (120-200 characters)",
+  "summary": "two-sentence meta description (120-200 chars): sentence 1 opens with the same concrete keyword combination and states the news, sentence 2 states the consequence — no generic lead-in",
   "tags": ["tag1", "tag2", "tag3", "tag4"],
   "cover_theme": "security | ai-software | datacenter | semiconductor | economy-trade | mobile-ai",
   "image_prompt": "Dark minimalist editorial photography representing the specific company product, architecture, or macro theme (e.g. glowing emerald GPU chip for Nvidia, sleek silver EV for Tesla, marble central bank columns for Fed, maritime oil tankers for conflict), 16:9 widescreen, dramatic studio lighting, ultra sharp, strictly NO company logos, NO real human faces, NO text, NO words, NO letters",
-  "body": "Markdown body (## Executive Summary ... ## Market & Industry Implications ... ## Key Takeaways for Investors ... ## Bottom Line)"
+  "body": "Markdown body (## Executive Summary ... ## Market & Industry Implications ... ## Key Takeaways for Investors ... ## Bottom Line). The first bullet under ## Executive Summary must open with the same keyword combination."
 }}"""
 
 
@@ -378,6 +386,64 @@ def normalize_title(title: str) -> str:
     return re.sub(r"[^0-9a-z가-힣]+", "", (title or "").lower())
 
 
+SEO_LEAD_STOPWORDS = {
+    "the", "a", "an", "and", "but", "or", "for", "to", "of", "in", "on", "at", "as", "by",
+    "with", "from", "is", "are", "was", "were", "be", "when", "why", "how", "what", "who",
+    "where", "which", "that", "this", "these", "those", "it", "its", "new", "after", "before",
+    "amid", "inside", "weekly", "dec", "can", "will", "could", "should", "does", "do",
+}
+
+
+def seo_keywords(title: str) -> list[str]:
+    """Concrete search keywords a Google reader would type: ticker, acronym, figure, lead name."""
+    found: list[str] = []
+
+    def add(token: str) -> None:
+        token = token.strip().strip(".,;:")
+        if token and token.lower() not in {x.lower() for x in found}:
+            found.append(token)
+
+    for match in re.finditer(r"\(([A-Z]{1,5})\)", title):
+        add(match.group(1))
+    for match in re.finditer(r"\$?\d[\d,.]*\s?(?:%|percent|billion|million|trillion|[BMKT]\b)?", title):
+        if any(ch.isdigit() for ch in match.group(0)):
+            add(match.group(0))
+    for match in re.finditer(r"\b[A-Z]{2,}\b", title):
+        add(match.group(0))
+    words = re.findall(r"[A-Za-z][A-Za-z0-9&.'\-]*", title)
+    if words and words[0].lower().strip(".'-") not in SEO_LEAD_STOPWORDS:
+        add(words[0])
+    return found
+
+
+def seo_keyword_issue(data: dict) -> str:
+    """Ensure title, meta summary, and first Executive Summary bullet lead with concrete keywords."""
+    title = str(data.get("title") or "").strip()
+    summary = str(data.get("summary") or "").strip()
+    body = str(data.get("body") or "").strip()
+    keywords = seo_keywords(title)
+    if not keywords:
+        return "title has no concrete search keyword (company, ticker, product, or figure)"
+    lowered = [k.lower() for k in keywords]
+
+    title_head = " ".join(title.split()[:7]).lower()
+    if not any(k in title_head for k in lowered):
+        return "title must place the concrete keyword combination in its first 3-7 words"
+
+    sentences = re.split(r"(?<=[.!?])\s+", summary)
+    summary_head = " ".join((sentences[0] if sentences else summary).split()[:18]).lower()
+    if not any(k in summary_head for k in lowered):
+        return "summary first sentence must open with the same concrete keywords as the title"
+
+    block = re.search(r"##\s*Executive Summary\s*\n+(.+?)(?:\n\s*\n|\n##\s)", body, re.S)
+    first_bullet = block.group(1).strip() if block else ""
+    first_bullet = re.sub(r"^[-*+]\s+", "", first_bullet)
+    bullet_head = " ".join(first_bullet.split()[:24]).lower()
+    if not any(k in bullet_head for k in lowered):
+        return "first Executive Summary bullet must open with the same concrete keywords as the title"
+    return ""
+
+
 def validate(data: dict) -> tuple[bool, str]:
     if not isinstance(data, dict):
         return False, "response is not an object"
@@ -400,6 +466,9 @@ def validate(data: dict) -> tuple[bool, str]:
         return False, f"missing required section: {', '.join(missing)}"
     if not re.match(r"^[a-z0-9]+(?:-[a-z0-9]+)*$", str(data.get("slug") or "")):
         return False, "bad slug format"
+    seo_issue = seo_keyword_issue(data)
+    if seo_issue:
+        return False, f"SEO rule: {seo_issue}"
     return True, ""
 
 
@@ -626,7 +695,17 @@ def main() -> int:
         ok, reason = validate(candidate)
         if not ok:
             log(f"  · validation failed: {reason}")
-            retry_note = "\n\nThe previous response did not match the required format. Include exactly the four subheads and output JSON only."
+            if reason.startswith("SEO rule:"):
+                seo_reason = reason.split(":", 1)[1].strip()
+                retry_note = (
+                    f"\n\nThe previous response was rejected: {seo_reason}. "
+                    "Rewrite it so the title, the first sentence of the summary, and the first Executive Summary bullet "
+                    "all open with the same concrete search keyword combination (company, ticker in parentheses if public, "
+                    "product/event, key figure) in the first few words. "
+                    "Include exactly the four subheads and output JSON only."
+                )
+            else:
+                retry_note = "\n\nThe previous response did not match the required format. Include exactly the four subheads and output JSON only."
             continue
         duplicate = find_recent_duplicate(candidate, recent)
         if duplicate:

@@ -1284,13 +1284,41 @@ def build_categories(posts: list[dict]) -> None:
                                content=content, canonical_path=canonical, active=slug))
 
 
+RELATED_COUNT = 2
+
+
+def select_related_posts(posts: list[dict], idx: int, limit: int = RELATED_COUNT) -> list[dict]:
+    """Pick previous posts for the 'Keep Reading' footer: older same-category first,
+    then the latest other older posts, then the latest newer posts as a fallback
+    so every article (including the oldest) shows two internal links."""
+    post = posts[idx]
+
+    def same_category(p: dict) -> bool:
+        return p["category"]["name"] == post["category"]["name"]
+
+    older_posts = posts[idx + 1:]
+    newer_posts = posts[:idx]
+    ordered = (
+        [p for p in older_posts if same_category(p)]
+        + [p for p in older_posts if not same_category(p)]
+        + [p for p in newer_posts if same_category(p)]
+        + [p for p in newer_posts if not same_category(p)]
+    )
+    picked: list[dict] = []
+    for candidate in ordered:
+        if candidate["slug"] == post["slug"] or candidate in picked:
+            continue
+        picked.append(candidate)
+        if len(picked) == limit:
+            break
+    return picked
+
+
 def build_posts(posts: list[dict]) -> None:
     for idx, post in enumerate(posts):
         newer = posts[idx - 1] if idx > 0 else None
         older = posts[idx + 1] if idx + 1 < len(posts) else None
-        related = [p for p in posts if p["slug"] != post["slug"] and p["category"]["name"] == post["category"]["name"]][:3]
-        if len(related) < 3:
-            related += [p for p in posts if p["slug"] != post["slug"] and p not in related][: 3 - len(related)]
+        related = select_related_posts(posts, idx)
 
         related_html = ""
         if related:
@@ -1304,8 +1332,8 @@ def build_posts(posts: list[dict]) -> None:
           </a>"""
                 for r in related
             )
-            related_html = f"""  <section class="related">
-    <h2 class="related-head">Related Reading</h2>
+            related_html = f"""  <section class="related" aria-label="Related Analysis">
+    <h2 class="related-head">Keep Reading</h2>
     <div class="related-grid">
 {cards}
     </div>
