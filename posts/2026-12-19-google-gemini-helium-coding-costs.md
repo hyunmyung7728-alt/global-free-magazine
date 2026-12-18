@@ -4,7 +4,7 @@ date: 2026-12-19 01:48
 category: AI · Tech
 summary: "Google's new Gemini Helium AI model reduces developer coding expenses by up to 30%, intensifying model pricing wars."
 tags: [Google, GOOGL, Artificial Intelligence, Software, Cloud Computing]
-image: "/assets/covers/pool/ai-software-01.png"
+image: "/assets/covers/2026-12-19-google-gemini-helium-coding-costs.png"
 featured: false
 ---
 ## Executive Summary
