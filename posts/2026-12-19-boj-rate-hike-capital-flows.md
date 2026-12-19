@@ -4,7 +4,7 @@ date: 2026-12-19 21:56
 category: Global Macro
 summary: "Bank of Japan (8301) rate hike to 1.5 percent tests global capital flows as Governor Ueda signals additional tightening ahead. This shift alters cross-border arbitrage conditions and challenges liquidity across global equity markets."
 tags: [Bank of Japan, Interest Rates, Global Macro, Fixed Income]
-image: "/assets/covers/pool/economy-trade-01.png"
+image: "/assets/covers/2026-12-19-boj-rate-hike-capital-flows.png"
 featured: false
 ---
 ## Executive Summary
