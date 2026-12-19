@@ -4,7 +4,7 @@ date: 2026-12-20 01:50
 category: Markets · Finance
 summary: "Strait of Hormuz tanker blasts and shipping halts spark crude oil and energy transport cost surges across global markets. Oil prices rebound sharply from four-month lows as maritime disruptions and infrastructure strikes threaten supply chains."
 tags: [Energy, Oil, Geopolitics, Shipping, Global Macro]
-image: "/assets/covers/pool/security-01.png"
+image: "/assets/covers/2026-12-20-hormuz-tanker-blasts-energy-spike.png"
 featured: false
 ---
 ## Executive Summary
