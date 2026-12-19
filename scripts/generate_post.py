@@ -522,11 +522,59 @@ def topic_tokens(text: str) -> set[str]:
     return {w for w in words if len(w) >= 4 and w not in GENERIC_TOPIC_WORDS}
 
 
+# Central banks whose names start with a generic word ("Bank", "Reserve", ...).
+# Without canonicalising these, principal_entity() reduces "Bank of Japan" and
+# "Bank of England" both to "bank" and flags unrelated monetary-policy stories
+# as duplicates. Acronym forms map to the same canonical name.
+ENTITY_ALIASES = {
+    "boj": "bank of japan",
+    "boe": "bank of england",
+    "bok": "bank of korea",
+    "pboc": "people's bank of china",
+    "rbi": "reserve bank of india",
+    "rba": "reserve bank of australia",
+    "rbnz": "reserve bank of new zealand",
+    "ecb": "european central bank",
+}
+ENTITY_ALIAS_FORMS: dict[str, list[str]] = {}
+for _alias, _canonical in ENTITY_ALIASES.items():
+    ENTITY_ALIAS_FORMS.setdefault(_canonical, []).append(_alias)
+ENTITY_ALIAS_FORMS.setdefault("people's bank of china", []).append("peoples bank of china")
+
+_MULTIWORD_BANK_RE = re.compile(
+    r"^(?:The\s+)?((?:(?:Reserve|People['’]?s|Central)\s+)?Bank\s+of\s+(?:the\s+)?)"
+    r"([A-Z][A-Za-z0-9&.'\-]+)(?:\s+([A-Z][A-Za-z0-9&.'\-]+))?"
+)
+_MULTIWORD_BANK_PREFIXES = {"New", "South", "Sri", "North", "Saudi", "United"}
+
+
 def principal_entity(title: str) -> str:
-    """Leading proper noun of a headline (usually the company), lowercased."""
-    head = (title or "").split(":")[0]
+    """Leading proper noun of a headline (usually the company or institution), lowercased."""
+    head = (title or "").split(":")[0].strip()
+    bank = _MULTIWORD_BANK_RE.match(head)
+    if bank:
+        prefix = " ".join(bank.group(1).split())
+        words = [bank.group(2)]
+        if bank.group(3) and bank.group(2) in _MULTIWORD_BANK_PREFIXES:
+            words.append(bank.group(3))
+        entity = f"{prefix} {' '.join(words)}".lower().replace("’", "'")
+        return ENTITY_ALIASES.get(entity, entity)
     match = re.search(r"[A-Z][A-Za-z0-9&.\-]{2,}", head)
-    return match.group(0).lower() if match else ""
+    entity = match.group(0).lower() if match else ""
+    return ENTITY_ALIASES.get(entity, entity)
+
+
+def entity_mentioned(entity: str, title: str) -> bool:
+    """Whether a headline names the entity, including its central-bank acronym aliases."""
+    if not entity:
+        return False
+    lowered = (title or "").lower().replace("’", "'")
+    if entity in lowered:
+        return True
+    for alias in ENTITY_ALIAS_FORMS.get(entity, ()):
+        if re.search(rf"(?<![a-z0-9]){re.escape(alias)}(?![a-z0-9])", lowered):
+            return True
+    return False
 
 
 def find_recent_duplicate(data: dict, recent: list[dict], window: int = 5) -> dict | None:
@@ -543,7 +591,7 @@ def find_recent_duplicate(data: dict, recent: list[dict], window: int = 5) -> di
             return post
         their_tokens = topic_tokens(f"{post['title']} {post.get('tags', '')}")
         shared = my_tokens & their_tokens
-        entity_hit = bool(my_entity) and (my_entity in post["title"].lower())
+        entity_hit = entity_mentioned(my_entity, post["title"])
         if entity_hit:
             # Same company: a duplicate when any other topic word is shared too.
             entity_words = topic_tokens(my_entity)
