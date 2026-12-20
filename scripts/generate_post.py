@@ -268,6 +268,7 @@ def build_prompt(headlines: list[dict]) -> str:
         )
     headline_block = "\n".join(lines) if lines else "(No headlines collected. Choose one recent structural shift in the industry and write about it.)"
     categories = " / ".join(CATEGORY_NAMES) if CATEGORY_NAMES else "AI · Tech / Global Macro / Markets · Finance"
+    categories_block = "\n".join(f'- "{c}"' for c in CATEGORY_NAMES) if CATEGORY_NAMES else '- "AI · Tech"'
 
     recent = load_recent_posts(7)
     recent_block = (
@@ -303,7 +304,9 @@ Do not summarize the news. Move through the sequence: why this matters now → w
 Do not copy sentences from any single article. Reconstruct one argument that runs across several headlines.
 Do not use figures you cannot verify; where needed, label uncertainty as an "industry estimate".
 
-category must be exactly one of: {categories}
+**Category rule (mandatory)**: the "category" field must be exactly ONE of these strings, copied character for character — never combine two categories and never put "/" in the value:
+{categories_block}
+Valid example: "AI · Tech". Invalid examples: "Tech / Global Macro", "AI · Tech / Global Macro".
 
 **SEO keyword rule (mandatory — most readers find us through Google)**:
 - Title: put the concrete search keyword combination (company name, ticker, product/service/event name, key figure) in the first 3-7 words — for example "Google (GOOGL) Gemini Helium API Pricing Cuts Coding Costs 30%" or "Anthropic $100M AI Bio Grants Reshape Health R&D" — then add the specific angle. No vague openings, puns, rhetorical questions, or quotes.
@@ -753,7 +756,12 @@ def main() -> int:
                     "Include exactly the four subheads and output JSON only."
                 )
             else:
-                retry_note = "\n\nThe previous response did not match the required format. Include exactly the four subheads and output JSON only."
+                allowed = ", ".join(f'"{c}"' for c in CATEGORY_NAMES) if CATEGORY_NAMES else '"AI · Tech"'
+                retry_note = (
+                    f"\n\nThe previous response was rejected: {reason}. "
+                    f"The category field must be exactly one of these strings, copied verbatim and never combined: {allowed}. "
+                    "Include exactly the four subheads and output JSON only."
+                )
             continue
         duplicate = find_recent_duplicate(candidate, recent)
         if duplicate:
