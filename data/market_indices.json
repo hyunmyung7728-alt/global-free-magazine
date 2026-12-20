@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 14:16 KST",
+  "updated_at": "2026-12-20 14:53 KST",
   "items": [
     {
       "id": "sp500",
@@ -175213,9 +175213,9 @@
       "unit": "$",
       "decimals": 0,
       "note": "Digital gold · global liquidity & risk appetite",
-      "price": 46309.0,
-      "change": 606.0,
-      "change_pct": 1.33,
+      "price": 46371.0,
+      "change": 668.0,
+      "change_pct": 1.46,
       "series": [
         47403.4336,
         47297.5195,
@@ -175229,8 +175229,8 @@
         43988.5391,
         44772.5352,
         45702.8281,
-        46308.5195,
-        46308.52
+        46370.7891,
+        46370.79
       ],
       "history": [
         [
@@ -178571,7 +178571,7 @@
         ],
         [
           "2026-12-20",
-          46308.5195
+          46370.7891
         ]
       ]
     },
@@ -178583,10 +178583,11 @@
       "unit": "$",
       "decimals": 1,
       "note": "Smart contracts and DeFi settlement layer",
-      "price": 1541.8,
-      "change": 27.0,
-      "change_pct": 1.78,
+      "price": 1542.2,
+      "change": 27.4,
+      "change_pct": 1.81,
       "series": [
+        1431.2723,
         1442.1001,
         1428.8314,
         1509.6072,
@@ -178599,8 +178600,7 @@
         1358.8394,
         1435.2389,
         1514.7931,
-        1541.8199,
-        1541.82
+        1542.24
       ],
       "history": [
         [
@@ -181757,7 +181757,7 @@
         ],
         [
           "2026-12-20",
-          1541.8199
+          1542.24
         ]
       ]
     },
@@ -181769,9 +181769,9 @@
       "unit": "$",
       "decimals": 2,
       "note": "High-throughput layer-1 ecosystem",
-      "price": 59.12,
-      "change": 1.43,
-      "change_pct": 2.47,
+      "price": 59.19,
+      "change": 1.5,
+      "change_pct": 2.59,
       "series": [
         61.2493,
         59.2481,
@@ -181786,7 +181786,7 @@
         54.1541,
         55.9877,
         57.6936,
-        59.12
+        59.19
       ],
       "history": [
         [
@@ -184439,7 +184439,7 @@
         ],
         [
           "2026-12-20",
-          59.12
+          59.19
         ]
       ]
     },
@@ -184453,7 +184453,7 @@
       "note": "Cross-border payments and regulatory sensitivity",
       "price": 0.78,
       "change": 0.01,
-      "change_pct": 1.35,
+      "change_pct": 1.34,
       "series": [
         0.7701,
         0.7879,
@@ -184468,7 +184468,7 @@
         0.7331,
         0.761,
         0.77,
-        0.7804
+        0.7803
       ],
       "history": [
         [
@@ -187625,7 +187625,7 @@
         ],
         [
           "2026-12-20",
-          0.7804
+          0.7803
         ]
       ]
     },
@@ -187637,9 +187637,9 @@
       "unit": "$",
       "decimals": 2,
       "note": "Global exchange ecosystem token",
-      "price": 449.16,
-      "change": 6.28,
-      "change_pct": 1.42,
+      "price": 449.24,
+      "change": 6.36,
+      "change_pct": 1.44,
       "series": [
         458.6797,
         450.5751,
@@ -187654,7 +187654,7 @@
         429.8341,
         434.7967,
         442.8761,
-        449.16
+        449.24
       ],
       "history": [
         [
@@ -190811,7 +190811,7 @@
         ],
         [
           "2026-12-20",
-          449.16
+          449.24
         ]
       ]
     },
@@ -190824,8 +190824,8 @@
       "decimals": 3,
       "note": "Proof-of-stake layer-1 network",
       "price": 0.131,
-      "change": -0.0,
-      "change_pct": -0.02,
+      "change": 0.0,
+      "change_pct": 0.02,
       "series": [
         0.1293,
         0.1276,
@@ -194011,7 +194011,7 @@
       "note": "Retail sentiment and meme-liquidity gauge",
       "price": 0.0494,
       "change": 0.0015,
-      "change_pct": 3.05,
+      "change_pct": 3.09,
       "series": [
         0.0486,
         0.0485,
@@ -197195,9 +197195,9 @@
       "unit": "$",
       "decimals": 2,
       "note": "Institutional tokenization & subnet chain",
-      "price": 6.01,
-      "change": -0.05,
-      "change_pct": -0.8,
+      "price": 5.99,
+      "change": -0.07,
+      "change_pct": -1.13,
       "series": [
         5.6759,
         5.5809,
@@ -197212,7 +197212,7 @@
         5.6743,
         5.9045,
         6.0562,
-        6.008
+        5.988
       ],
       "history": [
         [
@@ -199773,7 +199773,7 @@
         ],
         [
           "2026-12-20",
-          6.008
+          5.988
         ]
       ]
     },
@@ -199785,9 +199785,9 @@
       "unit": "$",
       "decimals": 2,
       "note": "On-chain oracle and RWA infrastructure",
-      "price": 7.84,
+      "price": 7.83,
       "change": 0.01,
-      "change_pct": 0.18,
+      "change_pct": 0.07,
       "series": [
         7.5537,
         7.425,
@@ -199802,7 +199802,7 @@
         6.952,
         7.4428,
         7.8288,
-        7.843
+        7.834
       ],
       "history": [
         [
@@ -202959,7 +202959,7 @@
         ],
         [
           "2026-12-20",
-          7.843
+          7.834
         ]
       ]
     },
@@ -202973,7 +202973,7 @@
       "note": "Cross-chain interoperability protocol",
       "price": 0.59,
       "change": 0.01,
-      "change_pct": 1.34,
+      "change_pct": 1.1,
       "series": [
         0.5227,
         0.5281,
@@ -202988,7 +202988,7 @@
         0.5336,
         0.5699,
         0.5838,
-        0.5916
+        0.5902
       ],
       "history": [
         [
@@ -205565,7 +205565,7 @@
         ],
         [
           "2026-12-20",
-          0.5916
+          0.5902
         ]
       ]
     },
@@ -205577,9 +205577,9 @@
       "unit": "$",
       "decimals": 2,
       "note": "Legacy proof-of-work payments token",
-      "price": 42.47,
-      "change": 0.68,
-      "change_pct": 1.63,
+      "price": 42.48,
+      "change": 0.7,
+      "change_pct": 1.67,
       "series": [
         34.6491,
         35.0805,
@@ -205594,7 +205594,7 @@
         40.2791,
         41.0397,
         41.785,
-        42.467
+        42.481
       ],
       "history": [
         [
@@ -208935,7 +208935,7 @@
         ],
         [
           "2026-12-20",
-          42.467
+          42.481
         ]
       ]
     },
