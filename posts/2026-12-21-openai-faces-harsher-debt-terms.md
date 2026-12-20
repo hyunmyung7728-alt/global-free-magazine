@@ -4,7 +4,7 @@ date: 2026-12-21 01:47
 category: AI · Tech
 summary: "OpenAI faces stricter lending terms from creditors as ballooning financial losses raise doubts over its business model. Creditors are demanding harsher covenants to mitigate rising risks."
 tags: [OpenAI, Artificial Intelligence, Venture Capital, Finance, Credit Markets]
-image: "/assets/covers/pool/ai-software-01.png"
+image: "/assets/covers/2026-12-21-openai-faces-harsher-debt-terms.png"
 featured: false
 ---
 ## Executive Summary
