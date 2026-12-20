@@ -4,7 +4,7 @@ date: 2026-12-20 21:49
 category: Markets · Finance
 summary: "Samsung Electronics Texas investment expansion to 133 billion dollars adds three new semiconductor plants to capture advanced foundry demand. The massive capital injection tests local supply chains and alters global semiconductor manufacturing competition."
 tags: [Samsung Electronics, Semiconductors, Foundry, Texas, Global Macro]
-image: "/assets/covers/pool/semiconductor-01.png"
+image: "/assets/covers/2026-12-20-samsung-texas-expansion-foundry-dominance.png"
 featured: false
 ---
 ## Executive Summary
