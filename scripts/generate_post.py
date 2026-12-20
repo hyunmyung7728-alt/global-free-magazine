@@ -287,13 +287,16 @@ Today's candidate headlines (newest first, mixed across outlets):
 
 {headline_block}
 
-From the list above, select ONE topic following this strict priority order:
-1. **Breaking Major Override (publish when a major headline is present and not already covered in recent articles)**:
-   - Major statements or policy moves by Donald Trump (tariffs, AI/trade, macro policy)
-   - FOMC, Federal Reserve, or Fed Chair interest-rate/monetary policy news
-   - Major wars, military escalations, or geopolitical conflict affecting energy, shipping, or defense markets
-2. **Default (when no major override above is fresher/more urgent)**:
-   - Pick **today's single hottest individual company news** (e.g., Nvidia, Oracle, Tesla, Apple, Microsoft, Anthropic, OpenAI, Samsung, SK Hynix, etc.) — focus on that specific company's catalyst, numbers, and industry impact rather than a broad generic macro essay.
+From the list above, select ONE topic following this weekly editorial mix (Dec 21–27 target weights, balanced across the past 7 days — do not invent figures that are absent from the sources):
+- **Individual Company News — 35%** (prioritize AI financing/debt, capex, earnings, hardware vs. software margins, and token pricing wars when present)
+- **Fed & Global Central Banks — 30%** (FOMC, Fed Chair, BOJ, ECB, BOE rates, bond yields, FX carry-trade dynamics, and yield-gap effects)
+- **Wars & Geopolitics — 20%** (military escalations, chokepoints like Strait of Hormuz, oil/freight/insurance shocks, and defense supply chains)
+- **Trump & Policy Moves — 15%** (verified tariff, trade, export-control, or macro policy actions without partisan commentary)
+
+Selection rules:
+1. Check the "Recently published articles" list to avoid repeating the same theme day after day and keep the rolling 7-day mix close to the targets above.
+2. When a breaking major central-bank rate decision, geopolitical escalation affecting energy/shipping, or major policy shock appears and is not yet covered, prioritize it ahead of routine company news.
+3. Priority angles worth surfacing when supported by today's headlines: (a) BOJ rate hikes vs. persistent yen weakness / yield-gap mechanics, (b) AI capex/debt financing stress vs. high Treasury yields and energy costs, and (c) LLM token-pricing competition and inference economics.
 
 **Hard rule — no repeats with the "Recently published articles" list above**:
 - The event, company, and angle of those articles are already published. Do NOT write about the same company and the same event again, and do not reframe it with different wording (for example: if Tesla's EU assisted-driving / FSD approval already appears in the list, do not write about Tesla's EU assisted-driving or FSD approval, and do not retitle the same approval).
