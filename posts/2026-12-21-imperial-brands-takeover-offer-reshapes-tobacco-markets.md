@@ -4,7 +4,7 @@ date: 2026-12-21 17:47
 category: Markets · Finance
 summary: "Imperial Brands received a sweetened 29 billion pound takeover offer from Altria and Japan Tobacco as traditional cash-generative sectors face renewed consolidation pressures. The increased bid of 38.50 pounds per share highlights how major tobacco players are utilizing cash reserves to drive valuation scale."
 tags: [Imperial Brands, Altria, Japan Tobacco, Mergers and Acquisitions, Global Markets]
-image: "/assets/covers/pool/economy-trade-01.png"
+image: "/assets/covers/2026-12-21-imperial-brands-takeover-offer-reshapes-tobacco-markets.png"
 featured: false
 ---
 ## Executive Summary
