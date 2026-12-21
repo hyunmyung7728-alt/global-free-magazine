@@ -4,7 +4,7 @@ date: 2026-12-22 01:48
 category: AI · Tech
 summary: "Microsoft CEO Satya Nadella warns AI makes cyberattacks faster and more frequent, driving up business security costs. Firms face shorter response windows and permanent security expenditure increases."
 tags: [Microsoft, Artificial Intelligence, Cybersecurity, Software]
-image: "/assets/covers/pool/ai-software-01.png"
+image: "/assets/covers/2026-12-22-microsoft-ai-cyberattack-defense-costs.png"
 featured: false
 ---
 ## Executive Summary
