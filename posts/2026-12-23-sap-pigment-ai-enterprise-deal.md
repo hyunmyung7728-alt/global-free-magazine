@@ -4,7 +4,7 @@ date: 2026-12-23 01:49
 category: AI · Tech
 summary: "SAP (SAP) Pigment $3B deal drives its AI enterprise software push as legacy tech giants race to capture corporate data planning workflows. This $3 billion acquisition highlights a broader enterprise software shift toward real-time AI modeling."
 tags: [SAP, Pigment, Artificial Intelligence, Enterprise Software, Mergers and Acquisitions]
-image: "/assets/covers/pool/ai-software-01.png"
+image: "/assets/covers/2026-12-23-sap-pigment-ai-enterprise-deal.png"
 featured: false
 ---
 ## Executive Summary
