@@ -4,7 +4,7 @@ date: 2026-12-22 17:43
 category: AI · Tech
 summary: "ASML shares fell 3 percent after the U.S. House passed a bill tightening AI export controls. The new legislation risks straining international supply chains and pressuring semiconductor equipment makers."
 tags: [ASML, Semiconductors, Export Controls, U.S. House, China]
-image: "/assets/covers/pool/semiconductor-01.png"
+image: "/assets/covers/2026-12-22-asml-ai-export-control-bill.png"
 featured: false
 ---
 ## Executive Summary
