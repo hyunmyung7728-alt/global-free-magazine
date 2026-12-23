@@ -4,7 +4,7 @@ date: 2026-12-24 01:51
 category: AI · Tech
 summary: "Meta platforms will enforce stricter teenager restrictions on Instagram and Facebook starting next February. The policy shift forces digital platforms to adjust youth user acquisition strategies and ad monetization models."
 tags: [Meta, Instagram, Facebook, Artificial Intelligence, Regulation]
-image: "/assets/covers/pool/ai-software-01.png"
+image: "/assets/covers/2026-12-24-meta-instagram-facebook-teen-ban.png"
 featured: false
 ---
 ## Executive Summary
