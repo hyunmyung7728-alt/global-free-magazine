@@ -4,7 +4,7 @@ date: 2026-12-23 17:43
 category: AI · Tech
 summary: "GM (GM) Google Gemini OnStar AI Assistant launching in 2027 brings advanced generative intelligence to vehicles. The new automotive assistant debuts in the 2027 Cadillac Lyriq."
 tags: [GM, Google, Alphabet, Artificial Intelligence, Automotive]
-image: "/assets/covers/pool/mobile-ai-01.png"
+image: "/assets/covers/2026-12-23-gm-google-gemini-onstar-2027.png"
 featured: false
 ---
 ## Executive Summary
