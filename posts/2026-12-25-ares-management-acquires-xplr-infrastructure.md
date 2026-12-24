@@ -4,7 +4,7 @@ date: 2026-12-25 01:48
 category: Markets · Finance
 summary: "Ares Management (ARES) acquires XPLR Infrastructure at a 100% premium, signalling aggressive infrastructure consolidation. Asset managers are driving record dealmaking to diversify revenue streams amid high interest rates."
 tags: [Ares Management, XPLR Infrastructure, Mergers and Acquisitions, Infrastructure]
-image: "/assets/covers/pool/economy-trade-01.png"
+image: "/assets/covers/2026-12-25-ares-management-acquires-xplr-infrastructure.png"
 featured: false
 ---
 ## Executive Summary
