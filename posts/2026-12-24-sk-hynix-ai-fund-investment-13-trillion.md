@@ -4,7 +4,7 @@ date: 2026-12-24 21:52
 category: AI · Tech
 summary: "SK Hynix 13.4 trillion won AI fund investment reshapes the global semiconductor financing landscape. This capital deployment aims to secure advanced memory and logic supply chains amid intensifying infrastructure demand."
 tags: [SK Hynix, Semiconductors, Artificial Intelligence, Venture Capital, Supply Chain]
-image: "/assets/covers/pool/semiconductor-01.png"
+image: "/assets/covers/2026-12-24-sk-hynix-ai-fund-investment-13-trillion.png"
 featured: false
 ---
 ## Executive Summary
