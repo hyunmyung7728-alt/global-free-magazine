@@ -4,7 +4,7 @@ date: 2026-12-26 01:50
 category: AI · Tech
 summary: "Amazon (AMZN) AI shopping agent partnership with Instinct threatens 30 percent ad revenue while forcing a major e-commerce strategy pivot. The move opens store shelves to third-party models like OpenAI and Meta, risking traditional search margins."
 tags: [Amazon, Artificial Intelligence, E-commerce, Advertising, Technology]
-image: "/assets/covers/pool/ai-software-01.png"
+image: "/assets/covers/2026-12-26-amazon-ai-shopping-agent-ad-revenue.png"
 featured: false
 ---
 ## Executive Summary
