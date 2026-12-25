@@ -4,7 +4,7 @@ date: 2026-12-25 17:42
 category: Markets · Finance
 summary: "Goldman Sachs acquires an 81.5% stake in TMap Mobility from SK Square, reshaping corporate strategy and venture capital exit pathways. The transaction signals a major portfolio realignment for institutional investors navigating South Korean tech markets."
 tags: [Goldman Sachs, SK Square, TMap Mobility, Mergers and Acquisitions]
-image: "/assets/covers/pool/economy-trade-01.png"
+image: "/assets/covers/2026-12-25-goldman-sachs-tmap-mobility-acquisition.png"
 featured: false
 ---
 ## Executive Summary
